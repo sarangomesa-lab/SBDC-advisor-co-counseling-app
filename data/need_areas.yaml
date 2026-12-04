@@ -1,0 +1,76 @@
+# "What does your client need?" dropdown on the Find tab.
+# Each need area lists the topics (sub-competencies) that help with it.
+# A topic can appear in more than one area. Topic names must match
+# data/competencies.yaml exactly (the app warns you if one doesn't).
+need_areas:
+  Technology, systems & cybersecurity:
+  - Building a Business Profile
+  - Operational Resource Efficiency
+  - Build Performance Capacity
+  - Enterprise Risk Mitigation
+  - Operational Excellence
+  - Scalable Infrastructure
+  - Mitigating Risk
+  Marketing, sales & customers:
+  - Problem-Solution Fit & Ideal Customer Profile (ICP)
+  - Go-To-Market Strategy
+  - Official Market Launch
+  - Brand Differentiation
+  - Revenue Growth
+  - Product Market Fit
+  - Scalable Customer Acquisition
+  - Develop Market Expansion
+  - Scaling Customer Acquisition
+  - Customer Lifetime Value
+  - Creating Market Power
+  Startup & business planning:
+  - Developing a Business Research Plan
+  - Problem-Solution Fit & Ideal Customer Profile (ICP)
+  - Building a Business Model
+  - Legal, Regulatory, & Business Structure
+  - Building a Business Profile
+  - Building a Financial Model
+  - Official Market Launch
+  Access to capital, loans & credit:
+  - Building a Bankable Client & Credit Profile
+  - Preparing for Debt Financing
+  - Preparing for Equity Raise
+  - Capital Access & Enterprise Value
+  - Build Credit Capacity
+  - Grow & Maintain Equity
+  Financial management & cash flow:
+  - Building a Financial Model
+  - Sound Financial Strategy & Cash Flow
+  - Create and Manage KPIs
+  - Build and Maintain Working Capital
+  - Maximizing Financial Performance
+  Legal, compliance & risk:
+  - Legal, Regulatory, & Business Structure
+  - Risk Mitigation & Regulatory Compliance
+  - Enterprise Risk Mitigation
+  - Mitigating Risk
+  Operations & supply chain:
+  - Operational & Fulfillment Capacity
+  - Operational Resource Efficiency
+  - Fortify Key Relationships
+  - Build Performance Capacity
+  - Operational Excellence
+  - Fortifying Supply Chain
+  Hiring, people & leadership:
+  - Culture of Innovation
+  - Talent Attraction & Retention
+  - Human Capital Scalability
+  - Develop Growth Leadership
+  - Right-Sizing Workforce
+  - Developing High-Performance Leadership
+  Strategy, growth & governance:
+  - Culture of Innovation
+  - Align Vision & Strategy
+  - Develop Market Expansion
+  - Institutional Governance
+  - Create and Manage KPIs
+  Valuation, exit & succession:
+  - Capital Access & Enterprise Value
+  - Grow & Maintain Equity
+  - Exit & Capital Readiness
+  - Institutional Governance

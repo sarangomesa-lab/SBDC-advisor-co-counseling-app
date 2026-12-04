@@ -1,0 +1,1412 @@
+scale:
+- score: 0
+  label: First Time Knowledge
+- score: 1
+  label: Have Limited Knowledge
+- score: 2
+  label: Have Some Experience
+- score: 3
+  label: Use Regularly
+- score: 4
+  label: Can Teach Subject
+tiers:
+- id: tier0
+  name: Planning a Successful Launch
+  tier: 0
+  description: 'Pre-venture: getting ready for a successful launch. The owner needs the ability to execute — acceptable credit,
+    access to startup money, experience managing people, money and assets, and a business concept.'
+  categories:
+  - name: Discovery & Concept Validation
+    sub_competencies:
+    - name: Developing a Business Research Plan
+      definition: Checking whether a business idea will really work before the owner spends money — by talking to real customers,
+        studying the market and competitors, and testing prices.
+      why_it_matters: Most new businesses fail because they are built on guesses. Research cuts wasted money and gives banks
+        and investors proof that the idea is sound.
+      skills:
+      - name: Define Research Hypotheses & Target ICP Parameters
+        definition: List the key guesses the business depends on (for example, "people will pay $50 for this") and describe
+          the ideal customer you will test them with.
+        example: A planned kitchen-cleaning service assumed restaurants wanted eco-friendly products. After 15 interviews,
+          they learned owners mainly worried about failing health inspections — so they changed their pitch to "pass your
+          inspection."
+      - name: Execute Primary Field Discovery (Customer & Industry Interviews)
+        definition: Talk directly with potential customers and people in the industry to hear first-hand what they need and
+          how they buy.
+        example: Someone planning a dog daycare talked with 30 pet owners nearby and found that many people working from home
+          wanted half-day pickup — something no competitor offered.
+      - name: Conduct Secondary Market Sizing & Competitive Whitespace Mapping
+        definition: Use existing data and reports to estimate how big the market is, see what competitors offer, and find
+          a gap the business can fill.
+        example: A new accounting firm looked at 10 local competitors, saw they all offered general bookkeeping, and chose
+          to focus on franchise owners, who weren't being served well.
+      - name: Test Pricing Sensitivity & Value-Based Elasticity
+        definition: Find out how much customers are actually willing to pay — and at what price they walk away — before setting
+          prices.
+        example: A software founder planned to charge $49/month. A pricing survey showed business buyers thought that was
+          "too cheap to trust" and expected about $299/month — so they launched at the higher price.
+      - name: Synthesize Feasibility Package for Bankability & Capital Raising
+        definition: Pull all the research into one clear report that shows a lender or investor the business can work.
+        example: An owner applying for a $150,000 SBA loan attached a report based on 20 customer interviews. The loan officer
+          approved it in 14 days and said the customer research reduced the risk.
+    - name: Problem-Solution Fit & Ideal Customer Profile (ICP)
+      definition: Making sure the business solves a real, urgent problem for a clearly defined group of customers (the "ideal
+        customer") — and that they will pay for it — before building or buying anything big.
+      why_it_matters: Selling to "everyone" is expensive and slow. Focusing on the right customer with a real problem makes
+        sales easier and protects cash.
+      skills:
+      - name: Define the Hyper-Specific Ideal Customer Profile (I/ICP)
+        definition: Describe the best-fit customer in detail — industry, size, location, budget, who makes the buying decision
+          — instead of "anyone who might buy."
+        example: An accounting startup stopped targeting "small businesses" and focused on HVAC companies with $1–5M in sales
+          and 5+ vans. Now their marketing could mention the exact software those owners use.
+      - name: Find and Confirm Urgent Customer Problems
+        definition: Prove the customer's problem is painful enough that they want to pay to fix it now, not "someday."
+        example: Before building HR software, a founder interviewed 20 restaurant managers. Scheduling wasn't a big deal to
+          them, but overtime fines cost them $3,000 a month — so the product was built around preventing overtime.
+      - name: Create a Simple Focused Core Offer
+        definition: Build a basic offer that solves the main problem well, without extras that add cost and complexity.
+        example: A consulting firm planned a 50-page sustainability audit, but clients only needed a 3-page report to pass
+          city inspections. They offered the short version at the same price and cut their work time by 80%.
+      - name: Secure Pre-Launch Commitments & Validate Willingness to Pay
+        definition: Get real signs of demand before launch — pre-orders, deposits, letters of intent or signed agreements.
+        example: A founder showed a slide deck to 12 trucking company managers. Six signed letters of intent to try the product,
+          which helped the founder raise $100,000.
+      - name: Package Problem-Solution Fit Metrics for Lenders & Investors
+        definition: Show lenders and investors the evidence (interviews, pre-sales, commitments) that customers want this.
+        example: A commercial laundry startup included 10 signed customer letters of intent with its SBA loan application.
+          The bank approved a $250,000 credit line because demand was proven.
+  - name: Business & Legal Architecture
+    sub_competencies:
+    - name: Building a Business Model
+      definition: 'Designing how the business will make money: who it sells to, what it sells, how it reaches customers, what
+        it costs to run, and how prices are set.'
+      why_it_matters: A great product can still lose money on every sale. A solid business model makes sure each sale is profitable
+        and the business can grow.
+      skills:
+      - name: Complete the Business Model Canvas & Value Architecture
+        definition: Fill in the one-page Business Model Canvas (customers, offer, channels, costs, revenue and more) so all
+          the pieces fit together.
+        example: A property maintenance company mapped its business model and saw that one-off repair jobs cost too much to
+          sell. They switched to yearly maintenance plans, which gave them steady monthly income.
+      - name: Engineer Value-Based Pricing Tiers & Unit Economics
+        definition: Set prices based on the value to the customer — not just cost plus a markup — often as good / better /
+          best options, and confirm each sale makes a profit.
+        example: An IT support startup replaced $50/hour billing with three monthly plans ($79 / $129 / $199 per employee).
+          Revenue per client went up 140%.
+      - name: Design Frictionless Distribution & Partner Channels
+        definition: 'Choose and test the easiest ways to get the offer in front of buyers: online, direct sales, stores or
+          partners.'
+        example: A corporate wellness company partnered with insurance brokers, who offered the program to their business
+          clients — giving the company access to 50 clients without paying for ads.
+      - name: Map Key Resources, COGS, and Cost Structure Limits
+        definition: List what the business needs to run and what it costs — the direct cost of each sale (COGS) and the fixed
+          monthly bills — to know how soon it breaks even.
+        example: A food maker used a shared kitchen instead of renting its own. Its break-even point dropped from 5,000 units
+          a month to 800.
+      - name: Stress-Test the Model for Lender & Investor Bankability
+        definition: Turn the model into financial projections, test "what if" scenarios, and organize the documents a lender
+          or investor will ask for.
+        example: An owner asking for a $175,000 SBA loan showed the bank that the numbers still worked if sales were slower
+          than planned. The bank approved the loan at a good rate.
+    - name: Legal, Regulatory, & Business Structure
+      definition: Setting the business up legally — the right type of entity, written owner agreements, licenses and permits,
+        standard contracts — and keeping the paperwork organized.
+      why_it_matters: A weak legal setup puts the owner's personal assets at risk, invites fines and partner disputes, and
+        can block loans and contracts.
+      skills:
+      - name: Select Entity Type & Corporate Infrastructure
+        definition: Pick the right business structure (LLC, S-Corp, C-Corp, etc.) for taxes, personal liability protection
+          and future funding, and register it properly.
+        example: A cleaning company set up as an LLC instead of a partnership. When a client sued over a damaged floor, the
+          owners' personal savings were protected.
+      - name: Formalize Governance Agreements & IP Assignment
+        definition: Put ownership, decision-making rules and who owns the ideas and creations (intellectual property) in writing
+          — for example, an operating agreement.
+        example: When a co-founder left a startup after six months, their written operating agreement meant they didn't keep
+          a 30% ownership share — which would have scared off future investors.
+      - name: Secure Municipal, State, and Industry Regulatory Approvals
+        definition: Find and obtain every license, permit, zoning approval and industry registration the business needs, and
+          keep them current.
+        example: A medical spa got all its state approvals and permits before signing its lease, so it opened on time instead
+          of paying $15,000 a month in rent while closed.
+      - name: Codify Standard Commercial Contracts & Scope Guards
+        definition: Have standard contracts for customers, vendors and employees that clearly define the work and limit the
+          business's risk.
+        example: An IT consulting firm's standard contract limited how much it could be sued for. When a client had a server
+          outage, that clause protected the firm from a $500,000 claim.
+      - name: Build an Organized, Audit-Ready Digital Folder
+        definition: Keep the core legal, ownership and tax documents in one secure online folder so a bank, insurer or investor
+          can review them quickly.
+        example: A packaging company applying for a $300,000 loan gave the bank one organized online folder with all its licenses,
+          permits and legal documents. The bank finished its review in 10 days.
+    - name: Building a Business Profile
+      definition: Making the business look established and trustworthy — a real business address and phone, a business credit
+        file, online listings and professional sales materials.
+      why_it_matters: Banks, vendors and large customers check whether a business is legitimate. A home address and personal
+        cell number can get a loan or contract turned down.
+      skills:
+      - name: Establish Corporate Contact & Location Infrastructure
+        definition: Get a business address, phone number, website and email that match everywhere and pass lender verification
+          checks.
+        example: A freight broker replaced the owner's personal Gmail and home address with a business address, website email
+          and business phone line. The bank verified the business quickly and approved a $50,000 equipment line.
+      - name: Register Corporate Identity Across Credit Reporting Agencies
+        definition: Set up business credit files with the business credit bureaus (Dun & Bradstreet, Experian Business, Equifax
+          Business) so the business builds credit separate from the owner.
+        example: A small manufacturer set up a Dun & Bradstreet profile and paid three supplier accounts early. Within two
+          months it had a strong business credit score and got 60-day terms on $40,000 of materials.
+      - name: Optimize Google Business Profile & Digital Directories
+        definition: Claim and complete the Google Business Profile and key online directories so customers can find the business
+          and it looks credible.
+        example: An IT services company completed its Google Business Profile with 15 photos. In its first month, the listing
+          brought in 12 quote requests from local businesses.
+      - name: Create Professional Company Profiles & Sales Materials
+        definition: Create a capability statement, brochure or company profile that shows services, experience and credentials
+          to large buyers, government agencies and lenders.
+        example: A logistics consulting firm created a one-page company summary with its industry codes and credentials. It
+          helped them win a $120,000 contract with a local transit agency.
+      - name: Package Profile Verification for Lenders & Underwriters
+        definition: Gather the business identity documents, credit reports and listings into one clean package a lender can
+          verify quickly.
+        example: An owner applying for a credit line gave the bank matching state filings, a Dun & Bradstreet listing and
+          a verified Google profile. The bank approved a $30,000 limit within a day.
+  - name: Financial Modeling & Operational Readiness
+    sub_competencies:
+    - name: Building a Financial Model
+      definition: Building financial projections — profit per sale, monthly costs, and a forecast of the profit & loss, balance
+        sheet and cash flow — to see if and when the business will make money.
+      why_it_matters: Without numbers, owners make pricing, hiring and inventory decisions blind. A model shows how much cash
+        is needed before break-even, and lenders require one.
+      skills:
+      - name: Calculate Per-Unit Profit & Profit Margins
+        definition: Work out exactly what it costs to make and deliver one product or service, and how much profit is left
+          from the price.
+        example: A beverage company planned to sell 6-packs for $24. It found each pack cost $11.50 to produce, ship and process
+          — then negotiated with its bottler to bring that down to $8.20 per pack.
+      - name: Build Fixed Overhead & Personnel Schedules
+        definition: List all the monthly bills that must be paid no matter how much is sold — rent, salaries, software, insurance.
+        example: A consulting startup's fixed monthly costs were $18,000. By using part-time specialists instead of full-time
+          staff, it cut them to $9,500 — nearly halving the sales needed to break even.
+      - name: Construct the Integrated 3-Statement Pro-Forma Model
+        definition: Build linked projections of the three main financial statements — profit & loss, balance sheet and cash
+          flow — for the next few years.
+        example: A bakery owner built three years of projected profit & loss, balance sheet and cash flow statements. It showed
+          that buying a second oven in year two would leave cash short for three months — so they planned a credit line ahead
+          of time.
+      - name: Run Scenario Stress-Testing & Sensitivity Analysis
+        definition: Test "what if" scenarios — slower sales, higher costs, late customer payments — to see how the business
+          holds up.
+        example: A cleaning company tested what would happen if sales came in 30% lower than planned. The model showed it
+          would run out of cash in month five, so the owner raised more starting cash before launching.
+      - name: Package the Financial Model for Underwriters & Investors
+        definition: Present the projections with clear, reasonable assumptions so a lender or investor can follow and trust
+          them.
+        example: An owner seeking a loan explained every assumption in the projections — prices, customer numbers, costs —
+          and where each came from. The loan officer could follow the logic and approved the loan without asking for revisions.
+    - name: Operational & Fulfillment Capacity
+      definition: Making sure the business can actually deliver what it sells — smoothly, on time and with good quality —
+        even when orders increase.
+      why_it_matters: If marketing works but delivery breaks down, late orders and mistakes quickly damage the business's
+        reputation.
+      skills:
+      - name: Map the Value Stream & Eliminate Manual Bottlenecks
+        definition: Draw out every step from closing a sale to a delivered, billed and supported customer, then fix the slow
+          or manual steps.
+        example: A custom apparel brand found staff were retyping every order into the shipping software. Connecting the online
+          store to the shipping system saved 4 minutes per order.
+      - name: Build Digital Standard Operating Procedures (SOPs)
+        definition: Write down how key tasks are done, step by step (Standard Operating Procedures), so others can do them
+          without the owner.
+        example: An IT services firm turned its 15-step client setup into a written checklist. New technicians were up to
+          speed in 5 days instead of 4 weeks.
+      - name: Establish Dual-Sourcing & Supply Chain Contingency
+        definition: Have a backup supplier for key items so a price increase, shortage or shipping delay doesn't stop the
+          business.
+        example: A coffee roaster lined up two packaging suppliers before launch. When the main one had a 6-week delay, they
+          switched to the backup within a day and never stopped shipping.
+      - name: Implement Quality Assurance (QA) Checkpoints & SLA Tracking
+        definition: Add quality checks that catch mistakes before customers see them, and track whether delivery promises
+          are being met.
+        example: A meal-prep company added a quick temperature and weight check before sealing each order. Catching mistakes
+          early kept customer satisfaction at 98% in their first month.
+      - name: Package Operational Readiness for Bank Underwriting & Scaling
+        definition: Show lenders and investors that the business can handle growth without breaking down.
+        example: An owner applying for a $150,000 SBA loan showed the bank written procedures and a shipping partner that
+          could handle more volume. The bank cited that readiness when approving the loan.
+    - name: Go-To-Market Strategy
+      definition: The plan for reaching and winning customers — which channels to use, what to say, how to sell and how to
+        track results.
+      why_it_matters: Without a plan, businesses spend on scattered marketing and depend on word of mouth. A clear plan brings
+        in customers more predictably and at lower cost.
+      skills:
+      - name: Map Buyer's Journey & Channel Selection
+        definition: Understand how the ideal customer looks for and buys solutions, and choose the channels where they actually
+          spend time.
+        example: A cybersecurity startup used LinkedIn messages to reach IT directors and Google ads for people searching
+          for its service. Using both channels brought 22 sales calls in the first month.
+      - name: Codify the Non-Founder Sales Playbook
+        definition: Write a sales guide (the pitch, common objections and answers, how to close) so someone other than the
+          owner can sell.
+        example: A fleet-tracking company gave its first salesperson a calculator showing each customer how much fuel they'd
+          save per truck. The new rep closed 65% of proposals without offering discounts.
+      - name: Launch Target Marketing & Direct Sales Outreach
+        definition: Send focused messages through the best channels to attract ready-to-buy customers and build a list of
+          leads before launch.
+        example: An HVAC maintenance company emailed and called local warehouse managers offering a free energy inspection.
+          They booked 14 visits before officially opening.
+      - name: Configure CRM Infrastructure & Pipeline Analytics
+        definition: Set up a CRM (customer relationship management) system to track leads, follow-ups and how many turn into
+          sales.
+        example: A software firm set up its CRM so reps couldn't send a proposal until the customer completed a needs assessment.
+          The share of proposals that turned into sales almost doubled.
+      - name: Package GTM Unit Economics for Lenders & Investors
+        definition: Show lenders and investors what it costs to win a customer (CAC) compared to what each customer is worth
+          over time (LTV).
+        example: An owner seeking a $175,000 SBA loan showed that each $1 spent on winning customers was expected to bring
+          back $3.80. The bank cited this when approving the loan.
+  - name: Capital Strategy, Bankability & Launch
+    sub_competencies:
+    - name: Preparing for Equity Raise
+      definition: Getting ready to raise money from investors in exchange for a share of ownership — clean ownership records,
+        financial projections, organized documents and a pitch.
+      why_it_matters: Unprepared owners get lower valuations, worse terms and long, distracting investor reviews.
+      skills:
+      - name: Clean Up Corporate Governance & Cap Table Architecture
+        definition: Make sure ownership is clearly documented (the cap table shows who owns what percentage) and owner protections
+          are in place before talking to investors.
+        example: A software company cleaned up its ownership records and set aside 10% of shares for future employees. When
+          investors reviewed the company, their legal check took just 4 days.
+      - name: Build the Dynamic 3-Statement Model & Use-of-Funds Roadmap
+        definition: Build financial projections that show how the investment will be spent and which milestones it will help
+          reach.
+        example: A logistics startup showed investors exactly how $500,000 would be spent and how it would grow monthly revenue
+          from $5,000 to $45,000 in 14 months.
+      - name: Construct the Audit-Ready Virtual Data Room (VDR)
+        definition: Set up a secure online folder (virtual data room) with every document an investor's lawyers and accountants
+          will ask for.
+        example: A manufacturing startup gave investors a link to a fully organized online document folder at their first
+          meeting. The investor made a $300,000 offer 10 days later.
+      - name: Craft the Investor Pitch Deck & Financial Narrative
+        definition: Create a short (10–12 slide) presentation that explains the opportunity, how the business makes money
+          and how it will grow.
+        example: A medical technology startup changed its pitch from technical details to the size of the market and 8 signed
+          customer letters. Twice as many investor meetings led to offers.
+      - name: Execute Target Investor Mapping & Syndication Strategy
+        definition: Make a list of investors who are a good fit and run an organized fundraising process with a clear timeline.
+        example: A software company was introduced to 25 investors who focus on its industry and scheduled all first meetings
+          within two weeks. The urgency helped it raise $400,000 in 45 days.
+    - name: Building a Bankable Client & Credit Profile
+      definition: Building business credit that is separate from the owner's personal credit — starting with small vendor
+        accounts and growing to bank credit.
+      why_it_matters: Relying on personal credit cards limits growth and puts personal assets at risk. Good business credit
+        opens up supplier terms and bank loans.
+      skills:
+      - name: Establish Bankable Corporate Foundation & Identity
+        definition: Make sure the business's name, address, phone, EIN and registrations match exactly everywhere lenders
+          and credit bureaus check.
+        example: A catering business changed its listed address from a home to its commercial kitchen and listed its business
+          phone in the national directory. Its first business credit card was approved within a day.
+      - name: Register Profiles with Business Credit Reporting Agencies
+        definition: Set up the business's credit files with the main business credit bureaus (Dun & Bradstreet, Experian,
+          Equifax).
+        example: A small manufacturer registered with Dun & Bradstreet and Experian before buying materials, so suppliers
+          could check its credit right away instead of asking for cash up front.
+      - name: Open Tier-1 Starter Vendor Accounts (Net-30)
+        definition: Open accounts with suppliers that let the business pay in 30 days (Net-30) and report on-time payments
+          to the credit bureaus.
+        example: A logistics company opened three starter supplier accounts (like Uline and Grainger), made small purchases
+          and paid early. It had a strong business credit score within 45 days.
+      - name: Advance to Tier-2 Revolving Business Credit & Fleet Cards
+        definition: Use that payment history to qualify for business credit cards, store credit and fuel/fleet cards.
+        example: An HVAC company used its good payment history to get Home Depot business cards ($20,000 total) and a fuel
+          card for its vans — without using the owner's personal credit.
+      - name: Package Commercial Credit File for Bank Debt & SBA Capital
+        definition: Combine the business credit scores, projections and company filings into a package for a bank or SBA loan.
+        example: An owner seeking a $150,000 SBA loan showed six active business credit accounts and a strong business credit
+          score. The bank approved the loan without asking for extra real estate as collateral.
+    - name: Preparing for Debt Financing
+      definition: Getting the business ready to borrow — meeting lender credit standards, showing the loan can be repaid,
+        identifying collateral and putting together the loan package.
+      why_it_matters: Poor preparation leads to denials, high interest rates or giving up too much collateral. Good preparation
+        gets better terms while the owner keeps 100% ownership.
+      skills:
+      - name: Verify Entity Bankability & Credit Baselines
+        definition: Check that the business's credit and the personal credit of every owner with 20% or more meet lender minimums.
+        example: An owner planning a gym found an unpaid $400 medical bill on his credit report. Paying it raised his score
+          from 665 to 715 — above the bank's 680 minimum.
+      - name: Build the SBA-Compliant Pro-Forma & DSCR Model
+        definition: Create projections that show the business earns enough to make the loan payments (DSCR — lenders usually
+          want at least $1.25 of cash for every $1 of payments).
+        example: A food truck owner applied for a $100,000 loan with payments of $16,800 a year. Her projections showed $24,000
+          a year available to pay it — about $1.42 for every $1 owed — which satisfied the bank.
+      - name: Map Collateral & Identify Capital Injection Sources
+        definition: Identify assets that can secure the loan and where the owner's required cash contribution (down payment)
+          will come from.
+        example: For a $200,000 startup budget, a founder put in $30,000 of her own cash (15%) and used $170,000 of equipment
+          as collateral for the SBA loan.
+      - name: Assemble the Complete Bankability Submission Package
+        definition: Gather every personal, business, legal and financial document the lender needs into one organized package.
+        example: A laundry startup turned in a complete, organized loan package — tax returns, lease and equipment quotes
+          — so the loan officer didn't have to ask for anything missing.
+      - name: Execute Lender Matching & Pitch the Credit Committee
+        definition: Approach several lenders that are a good fit (for example, SBA Preferred Lenders) and present the request
+          to compare terms.
+        example: A business owner sent its loan package to three SBA Preferred Lenders. Two made offers, and the owner negotiated
+          a lower rate, saving $12,000 in interest.
+    - name: Official Market Launch
+      definition: Planning the business's opening — a small test run first, a coordinated launch campaign, quick support during
+        launch week, then a review.
+      why_it_matters: Treating launch as "flip the switch" invites system crashes, delays and bad early reviews. A planned
+        launch builds momentum.
+      skills:
+      - name: Execute a Controlled "Soft Launch" (Beta Phase)
+        definition: Open quietly to a small group of friendly customers first to test systems, payments and processes.
+        example: A software startup let 30 people from its waitlist use the product for 5 days first. They found a payment
+          bug and fixed it before the public launch.
+      - name: Finalize the 72-Hour Go-Live Marketing Campaign
+        definition: Line up all marketing (email, social media, PR, ads) to go out together at launch for maximum attention.
+        example: A consumer brand built a 2,000-person email list and launched with a "first 100 orders get a free gift" offer,
+          all sent the same morning. They made $18,000 in the first 4 hours.
+      - name: Establish War Room Operations & Real Time Support Triage
+        definition: Set up a dedicated team during launch week to fix problems and answer customers right away.
+        example: An equipment rental business had the owner and a senior technician answer live chat during launch week. They
+          answered 14 customer questions and turned 11 into rentals.
+      - name: Automate Post-Purchase Review Collection & Referral Loops
+        definition: Automatically ask happy early customers for reviews and referrals.
+        example: A training company automatically asked clients for reviews after each session. Within 10 days of launch they
+          had 12 five-star Google reviews and 3 video testimonials.
+      - name: Conduct Post-Launch Review & Transition to Steady-State Ops
+        definition: Review what worked and what didn't, fix the gaps, and move into normal day-to-day operations.
+        example: After launch, a supply company saw that social media ads brought lots of clicks but few sales, while direct
+          outreach brought 80% of contracts. They moved most of their marketing budget to outreach.
+- id: tier1
+  name: Creating Sustainability
+  tier: 1
+  description: Early-stage start-ups and organically growing companies working to become sustainable before pursuing a growth
+    model.
+  categories:
+  - name: Internal Foundation
+    sub_competencies:
+    - name: Sound Financial Strategy & Cash Flow
+      definition: Managing money week to week — knowing the profit on each sale, forecasting cash, collecting faster and making
+        sure the business can repay debt.
+      why_it_matters: Many businesses fail not from lack of sales but from running out of cash. This keeps enough cash on
+        hand and keeps the business bankable.
+      skills:
+      - name: Calculate Per-Unit Profit & Set Minimum Price Limits
+        definition: Know every direct cost of each product or service and set a minimum price so every sale makes money.
+        example: A printing company found each job cost $14 in ink, paper and labor, so it set a $42 minimum price — making
+          $28 on every order and covering its $2,800 monthly rent with 100 orders.
+      - name: Construct the 13-Week Rolling Cash Flow Model
+        definition: Keep a weekly forecast of cash coming in and going out for the next 13 weeks, and update it every week.
+        example: A consulting agency's 13-week cash forecast showed a $12,000 shortfall in week 6 because a big client would
+          pay late. They got a $20,000 credit line ahead of time and met payroll.
+      - name: Optimize Working Capital & Cash Conversion Cycle (CCC)
+        definition: Shorten the time between paying for inventory or labor and getting paid by customers (the cash conversion
+          cycle).
+        example: A cabinet maker started requiring a 50% deposit when contracts were signed, which covered all material costs.
+          They no longer needed an expensive short-term loan to buy materials.
+      - name: Establish Debt Service Coverage (DSCR) & Bankability Controls
+        definition: Track whether the business earns enough to cover its loan payments, the way banks measure it (DSCR).
+        example: An owner seeking a $150,000 loan showed $32,000 a year available to pay $22,000 in loan payments (about $1.45
+          for every $1 owed). The bank approved the loan.
+      - name: Run Monthly Budget Checks & Financial Stress Test
+        definition: Compare actual results to the budget every month, and test how the business would survive a sudden drop
+          in sales.
+        example: A maintenance company tested what would happen if sales dropped 25%. It showed they could stay profitable
+          by temporarily switching two full-time roles to contractors.
+    - name: Create and Manage KPIs
+      definition: Picking a few key numbers (Key Performance Indicators, or KPIs) that show how the business is doing, giving
+        each one an owner, and reviewing them regularly.
+      why_it_matters: Without the right numbers, owners track things that don't matter (like social media followers) and miss
+        real problems like cash burn or lost customers.
+      skills:
+      - name: Establish the Balanced Operational KPI Scorecard
+        definition: Choose 4–6 key numbers that cover money, getting customers, delivering the work and keeping customers.
+        example: 'A sanitation company replaced its 30-item weekly report with 5 key numbers: profit margin, daily sales calls,
+          on-time service, contract renewals and cash. Leadership could finally see what mattered.'
+      - name: Assign Single-Point Metric Ownership & Alert Thresholds
+        definition: Give each number one person who owns it, and set green / yellow / red ranges so problems are flagged early.
+        example: A software company set its cost to win a customer at yellow over $150 and red over $200. When it hit $220,
+          an alert went off and they paused the ads that weren't working.
+      - name: Build the Central Executive KPI Dashboard
+        definition: Put the numbers in one visual dashboard (Excel, Google Sheets, Looker Studio, HubSpot, etc.) that updates
+          automatically.
+        example: A small manufacturer built a one-page Google Sheets dashboard pulling in Shopify sales and QuickBooks costs.
+          Leaders could see cash and margins in 30 seconds.
+      - name: Institute the Weekly KPI Scorecard Review Cadence
+        definition: 'Hold a short weekly meeting focused only on the numbers: what changed and what to do about it.'
+        example: In its weekly numbers meeting, an online store noticed customer support replies were taking over 24 hours.
+          They found a broken email rule and fixed it that day.
+      - name: Package KPI Governance for Lenders & Investors
+        definition: Include the KPI tracking in loan packages and investor documents to show the business is well run.
+        example: An owner applying for a $200,000 SBA loan included their weekly scorecard. The bank said tracking customer
+          costs and margins every week reduced the risk.
+    - name: Operational Resource Efficiency
+      definition: Cutting waste and unnecessary costs in daily operations — supplies, software, inventory, energy and manual
+        work.
+      why_it_matters: Lower costs mean more profit on each sale and more months before the business runs out of cash.
+      skills:
+      - name: Conduct an Operational Resource & Overhead Audit
+        definition: Review all spending on utilities, software, materials and supplies to find quick savings.
+        example: A bakery reviewed its energy use and upgraded to energy-efficient ovens, cutting utility bills by $1,200
+          a month.
+      - name: Implement Workflow Automation & Digital SOPs
+        definition: Use software to remove repetitive manual tasks, and write down the streamlined way of doing the work.
+        example: An IT consulting firm connected its website booking form to its CRM and invoicing software. It saved 12 hours
+          a week of data entry and let the team take on 30% more clients.
+      - name: Establish Lean Inventory Controls & Scrap Diversion
+        definition: Keep only the inventory that's needed and reduce wasted materials to protect profit.
+        example: A furniture maker used precise cutting templates and sold its scrap to a recycler. Wood waste dropped 22%
+          and the scrap brought in $400 a month.
+      - name: Negotiate Lean Supplier Terms & Shared Resources
+        definition: Lower costs by sharing equipment or space, using flexible leases, or getting better deals from suppliers.
+        example: A specialty food brand used a shared kitchen instead of renting its own. Its fixed monthly costs dropped
+          from $6,500 to $1,800.
+      - name: Package Operational Efficiency for Lender & Investor Approval
+        definition: Show lenders and investors the lean costs and healthy profit margins.
+        example: An owner seeking a $120,000 SBA loan showed the bank automated workflows and healthy profit per sale. The
+          bank cited the low break-even point as a reason to approve.
+  - name: Culture of Innovation and Risk
+    sub_competencies:
+    - name: Culture of Innovation
+      definition: Building habits and simple systems so the team regularly comes up with, tests and improves ideas — for products,
+        services and the way work gets done.
+      why_it_matters: Businesses that don't adapt get passed by competitors and by changing customer needs.
+      skills:
+      - name: Establish the Operational "Innovation Pipeline" & Idea Backlog
+        definition: Have a simple system to collect, rate and prioritize new ideas from staff and customers.
+        example: A logistics company started a digital idea board for staff. A dispatcher suggested automatic text updates
+          for customers, which cut down on "where's my delivery?" calls.
+      - name: Empower Teams with Time-Boxed experimentation ("20% Time")
+        definition: Set aside regular time for team members to work on improvements and new ideas.
+        example: A digital agency held a monthly 24-hour project day. Two designers built a client setup portal that cut account
+          setup from 3 days to 2 hours.
+      - name: Implement Agile "Feedback-to-Feature" Rapid Sprints
+        definition: Turn customer feedback into improvements quickly, working in short cycles (for example, every two weeks).
+        example: A fitness app saw new users quitting during sign-up. In 48 hours, the team cut sign-up from 10 steps to 3,
+          and completion jumped from 40% to 88%.
+      - name: Institutionalize "Psychological Safety" and Smart Failure Analysis
+        definition: Make it safe to try things and fail; review what went wrong to learn from it, not to blame.
+        example: A brand tested a custom package that turned out too expensive. Instead of blaming the team, the owner held
+          a review, and they redesigned it into a cheaper insert customers still loved.
+      - name: Package Your Innovation Engine for Investors & Lenders
+        definition: Show investors and lenders the business has a repeatable way to keep improving.
+        example: A tech startup raising $300,000 showed investors its two-week improvement cycles and 15 completed experiments.
+          Investors said the team's speed was a key reason they invested.
+    - name: Talent Attraction & Retention
+      definition: Hiring the right people, getting them productive quickly, and keeping them through fair pay and chances
+        to grow.
+      why_it_matters: Bad hires and turnover are expensive and keep the owner stuck doing everything.
+      skills:
+      - name: Define Role Scorecards & Value-Based Employer Brand
+        definition: Describe what success looks like in each role (not just a list of duties) and why someone would want to
+          work there.
+        example: 'An agency replaced a generic "Sales Manager" posting with a clear goal: "Close 5 large accounts in 90 days."
+          It attracted an experienced salesperson who accepted a performance-based pay plan.'
+      - name: Implement a Rigorous Multi-Stage Selection Pipeline
+        definition: Use structured interviews and skills tests to judge what candidates can actually do and whether they fit
+          the team.
+        example: A logistics startup had support candidates handle 3 practice customer complaints during the interview. It
+          screened out people who looked good on paper but struggled under pressure.
+      - name: Deploy Automated 30-60-90 Day Onboarding Pipeline
+        definition: Have a clear plan for a new hire's first 90 days, with goals at 30, 60 and 90 days.
+        example: A manufacturer created a digital onboarding checklist with training videos. New workers were trained in 3
+          days instead of 2 weeks.
+      - name: Construct Competitive Incentive & Growth Architecture
+        definition: Offer pay, bonuses and career paths that reward results and give good people a reason to stay.
+        example: An online store paid its operations manager a $2 bonus for each order shipped on time. The manager improved
+          packing, earned $18,000 more, and saved the company $40,000.
+      - name: Package Human Capital Strategy for Investors & Lenders
+        definition: Show investors and banks the business has the team it needs to deliver.
+        example: A software startup applying for a $250,000 credit line showed that its core engineers had signed 2-year retention
+          agreements. The bank cited team stability when approving.
+    - name: Risk Mitigation & Regulatory Compliance
+      definition: Identifying what could go wrong — legal, safety, financial, data — and putting rules, insurance and procedures
+        in place to prevent it or limit the damage.
+      why_it_matters: One fine, lawsuit, data breach or shutdown can wipe out a small business, and many large customers and
+        lenders require proof of compliance.
+      skills:
+      - name: Conduct a Multi-Jurisdictional Compliance Audit
+        definition: List every city, state and federal rule that applies to the business and check that it is being followed.
+        example: A planned food processing plant checked all state and local permit requirements 90 days before launch, finished
+          inspections early, and avoided $20,000 in rent while waiting to open.
+      - name: Build an Operational Risk Matrix & Mitigating Plan
+        definition: List the biggest risks, how likely and how serious each one is, and the plan for handling each.
+        example: An IT consultancy ranked a data breach as its top risk and required two-step login on every device. It stopped
+          a data leak during a phishing attempt.
+      - name: Implement Multi-Layer Insurance & Risk Transfer Architecture
+        definition: Get the right insurance and use contracts so others share or carry the risks the business can't absorb.
+        example: A property maintenance firm required every subcontractor to carry $1M in insurance naming the firm. When
+          a subcontractor damaged a client's AC unit, the subcontractor's insurance paid.
+      - name: Establish Employee Safety, Data Security & Compliance SOPs
+        definition: Have written procedures and training so staff follow safety, data security and compliance rules every
+          day.
+        example: A medical tech startup trained its whole team on patient privacy (HIPAA) and data security. A routine check
+          found an unprotected laptop within 24 hours and fixed it before any breach.
+      - name: Package Compliance Governance for Bank & Investor Approval
+        definition: Show lenders and investors that the business manages risk responsibly.
+        example: An owner applying for a $250,000 SBA loan included a complete risk and compliance summary. The bank approved
+          it without adding extra loan conditions.
+    - name: Fortify Key Relationships
+      definition: Building strong, formal relationships with key partners, customers, suppliers and advisors.
+      why_it_matters: Good relationships bring warm referrals, loyal customers and better supplier terms — and they reassure
+        lenders.
+      skills:
+      - name: Map the Relationship Ecosystem & Identify Key Stakeholders
+        definition: 'Identify the top ~20 relationships that matter most: referral partners, key customers, main suppliers
+          and advisors.'
+        example: An IT security firm identified local accounting firms as key partners, since accountants advise clients on
+          data risk. Referral agreements with 3 firms brought 15 warm introductions.
+      - name: Formulate Strategic Co-Selling & Referral Partner Agreement
+        definition: Set up written referral or joint-selling agreements with businesses that serve the same customers.
+        example: A wellness company partnered with insurance brokers who offered its program to their corporate clients —
+          giving it access to 40 businesses without spending on ads.
+      - name: Launch the Customer Advisory Board (CAB) & VIP Pilot Program
+        definition: Invite key early customers to give regular feedback and try new offers; they often become testimonials.
+        example: A software startup asked 6 warehouse managers to give feedback every two weeks before launch. The product
+          got simpler, and 5 of the 6 became paying customers.
+      - name: Lock in Preferred Vendor SLAs & Trade Credit Terms
+        definition: Turn key suppliers into partners with agreed service standards and payment terms.
+        example: A coffee roaster met with its bean importers before launching and shared a 12-month buying forecast. It got
+          guaranteed monthly supply and 30-day payment terms.
+      - name: Package Relationship Capital for Lenders & Investors
+        definition: Gather partner agreements, letters of intent and advisor bios to show lenders and investors.
+        example: An owner seeking a $200,000 SBA loan included 4 signed customer letters of intent and 2 partner agreements.
+          The bank said the partnerships reduced the risk.
+  - name: Market Positioning & Revenue Expansion
+    sub_competencies:
+    - name: Brand Differentiation
+      definition: Making the business clearly different from competitors — a unique promise, a consistent message and look,
+        and a protected brand name.
+      why_it_matters: A "me-too" business ends up competing on price. A strong brand supports better pricing and lowers marketing
+        costs.
+      skills:
+      - name: Conduct White-Space Competitive Mapping & Unique Value Anchor
+        definition: Look at what competitors offer, find the gap, and define what makes the business different.
+        example: A janitorial startup saw every competitor advertising "low hourly rates." It positioned itself as a specialist
+          in cleaning medical clinics, charged 2.5 times the local rate, and signed 8 clinic contracts.
+      - name: Build the Value-Based Messaging Matrix & Brand Voice Guidelines
+        definition: Write the key messages and tone of voice the business uses everywhere so it sounds consistent and speaks
+          to customer needs.
+        example: A snack brand changed its message from "organic healthy snacks" to "5-ingredient energy food for busy executives."
+          Website sales doubled and it won corporate gift orders.
+      - name: Design Category-Defining Visual Identity Assets
+        definition: Create a logo, colors, fonts and materials that look professional and are easy to remember.
+        example: An HVAC company replaced its plain white vans with bold, branded vehicles and uniforms. It got 25 calls from
+          neighbors in the first week.
+      - name: Secure Intellectual Property (IP) & Digital Brand Footprints
+        definition: Register trademarks, domain names and social media handles so no one else can use the brand.
+        example: A software startup filed its trademark and bought matching web domains before launch. When a competitor later
+          tried to use a similar name, the trademark stopped them quickly.
+      - name: Package Brand Differentiation for Lenders & Investors
+        definition: Show lenders and investors how the brand protects pricing and market position.
+        example: An owner seeking a $175,000 SBA loan showed strong profit margins backed by a registered trademark and a
+          clear niche. The bank cited the strong brand when approving.
+    - name: Revenue Growth
+      definition: Growing sales through better pricing, selling more to existing customers, larger contracts and a faster
+        sales process.
+      why_it_matters: Relying on one product at one price makes every dollar harder to earn.
+      skills:
+      - name: Design the Multi-Tier Value-Based Pricing Matrix
+        definition: Offer good / better / best price options based on what customers value most.
+        example: A waste management company replaced its flat $300/month fee with 3 service levels. Over 60% of clients chose
+          the middle level, raising average revenue per client.
+      - name: Build Post-Purchase Expansion & Upsell Workflows
+        definition: After a sale, offer related products, upgrades or add-ons.
+        example: An IT supply company offered a $99/month maintenance plan at checkout. 35% of buyers added it, creating $4,200
+          a month in new recurring revenue.
+      - name: Formalize Corporate & B2B Volume Package Terms
+        definition: Create volume or contract packages for businesses and larger buyers that lock in longer-term sales.
+        example: A catering startup offered companies 12 monthly events at 15% off if paid up front. Two companies signed,
+          bringing in $36,000 before launch.
+      - name: Institute Sales Velocity Metrics & Pipeline Conversion SOPs
+        definition: Track how fast leads turn into customers, and standardize the steps to close sales sooner.
+        example: An equipment supplier offered a free first-year inspection to customers who signed within 7 days of a quote.
+          The average time to close a sale dropped from 28 days to 11.
+      - name: Package Revenue Growth Metrics for Lenders & Investors
+        definition: Show lenders and investors the sales trend and the plan for growing revenue.
+        example: An owner seeking a $175,000 SBA loan showed 3 different sources of revenue. The bank said the variety of
+          income reduced the risk.
+  - name: Capital Access & Long-Term Enterprise Value
+    sub_competencies:
+    - name: Capital Access & Enterprise Value
+      definition: Funding the business with the right mix of money (loans, investors, supplier credit) while building a business
+        that is valuable and sellable — not dependent on the owner.
+      why_it_matters: A business that depends only on the owner is a job, not an asset. Building value makes it easier to
+        borrow, raise money or sell later.
+      skills:
+      - name: Design the Blended Launch Capital Stack
+        definition: Plan the right mix of owner money, loans, investors and supplier credit to fund the business without giving
+          away too much ownership.
+        example: A founder needed $300,000. Instead of selling 45% of the company, she raised $50,000 from an investor, got
+          a $200,000 SBA loan and $50,000 in supplier credit — keeping 90% ownership.
+      - name: Build Transferable IP & Operational SOP Assets
+        definition: Turn the owner's know-how into documented systems and protected intellectual property that belong to the
+          company.
+        example: A consulting agency turned its method into a trademarked 5-step process and trained two junior consultants
+          to deliver it. The business was valued higher because it no longer depended on the founder.
+      - name: Establish Predictable & Contracted Revenue Streams
+        definition: Move from one-time sales to subscriptions, retainers or long-term contracts.
+        example: An HVAC company sold yearly maintenance agreements to building managers. With 35 contracts in its first quarter,
+          the steady income helped it get a $100,000 bank credit line.
+      - name: Construct the Audit-Ready Virtual Data Room (VDR)
+        definition: Keep all corporate, legal, financial and credit records in one secure online folder for lenders and investors.
+        example: A packaging startup gave the bank a link to an organized online folder with tax returns, lease and ownership
+          records at the first meeting. The loan was approved in 8 business days.
+      - name: Execute Capital Matchmaking & Debt/Equity Syndication
+        definition: Present the business to the right lenders and investors and line up the funding.
+        example: An owner seeking a $250,000 loan presented to 3 SBA Preferred Lenders. Two competed for the deal, so the
+          owner got a lower rate and didn't have to pledge personal real estate.
+- id: tier2
+  name: Manage and Plan Growth
+  tier: 2
+  description: Sustainable businesses aiming for aggressive, planned growth — often using outside resources such as loans,
+    investors and partners to grow.
+  categories:
+  - name: Strategic Foundation
+    sub_competencies:
+    - name: Align Vision & Strategy
+      definition: Turning the owner's long-term vision into clear goals that every team works toward, with regular check-ins
+        to stay on track.
+      why_it_matters: As businesses grow, teams drift and pull in different directions. Alignment focuses effort and speeds
+        up results.
+      skills:
+      - name: Codify the 3-Year Vision & Core Strategic Pillars
+        definition: Write down where the business will be in 3 years and the 3–4 main priorities to get there.
+        example: A logistics company was trying to expand into 4 new markets and build new software at the same time. A planning
+          session showed their real strength was one region — they focused there and profits went up.
+      - name: Cascade High-Level Vision Into Quarterly OKRs
+        definition: Break the 3-year goals into yearly goals and quarterly targets for each team (OKRs — Objectives and Key
+          Results).
+        example: 'An HVAC company''s goal was more recurring revenue, so the service team''s quarterly target became: "Convert
+          25% of repair customers to yearly maintenance plans." Renewals jumped.'
+      - name: Implement Weekly Scorecard & Review Cadence
+        definition: Hold a regular weekly meeting to check progress, spot problems and keep everyone aligned.
+        example: A software company replaced long, unfocused status meetings with a 30-minute scorecard review. Projects that
+          used to slip for months were caught within a week.
+      - name: Establish the Strategic Capital & Resource Filter
+        definition: Check every big expense, project or hire against the strategy before approving it.
+        example: A manufacturer found three teams building the same internal tool. Stopping the duplicate projects saved $120,000
+          a year.
+      - name: Package Strategic Alignment for Investors, Lenders, and Partners
+        definition: Show investors, lenders and partners that the business has a clear plan and doesn't depend on one person.
+        example: A healthcare company showed its bank two years of quarterly goals met on schedule. The bank gave it a growth
+          credit line at a good rate.
+    - name: Product Market Fit
+      definition: Confirming the business sells the right product to the right customers — the ones who are most profitable,
+        stay the longest and would be very disappointed without it.
+      why_it_matters: Growing before reaching a good fit leads to high marketing costs, lost customers and low margins from
+        serving the wrong buyers.
+      skills:
+      - name: Conduct an Account Profitability & ICP Retention Audit
+        definition: Look at past customer data to find what the most profitable, longest-staying customers have in common.
+        example: A firm serving three industries reviewed its accounts. Healthcare clients stayed 95% of the time and were
+          profitable; manufacturing clients needed custom work and left often. They focused on healthcare.
+      - name: Run the "Sean Ellis 40% PMF Survey" & Customer Discovery Interviews
+        definition: Ask customers "How would you feel if you could no longer use this?" — if 40% or more say "very disappointed,"
+          that's a strong sign of fit. Follow up with interviews.
+        example: 'A logistics software company surveyed customers: 52% said they''d be "very disappointed" without it, mostly
+          because of temperature alerts. The company dropped 3 rarely used features and focused on alerts.'
+      - name: Standardize the Core Offering & Eliminate Non-ICP
+        definition: Focus on a standard core offer and stop doing custom work for customers who aren't the right fit.
+        example: An IT company set a minimum client size of 25 employees and offered 2 standard packages. New client setup
+          dropped from 3 weeks to 2 days.
+      - name: Align Sales & Marketing Messaging to the ICP Customization
+        definition: Update marketing and sales materials to use the customers' own words and the problems they care about
+          most.
+        example: An HR software company changed its website headline from "Modern HR for growing teams" to "Payroll compliance
+          for construction contractors working in several states." Leads tripled.
+      - name: Package Product Market Fit (PMF) Metrics for Scalable Expansion and Capital Acquisition
+        definition: Show lenders, investors and buyers the evidence that customers want the product and stay with it.
+        example: A software startup showed investors strong customer survey results and that existing customers kept spending
+          more each year. It raised $2.5M at a higher valuation.
+    - name: Scalable Customer Acquisition
+      definition: Building a sales system that brings in customers predictably without depending on the owner — a documented
+        sales process, several lead sources and tracking.
+      why_it_matters: When sales depend on the owner's time and network, growth hits a ceiling.
+      skills:
+      - name: Codify the Non-Founder Sales Playbook
+        definition: Write down how the owner sells — the script, objections and demo — so hired sales reps can do it.
+        example: A security company wrote its founder's sales process into a playbook with call scripts and proposal templates.
+          Its first two sales hires hit their monthly targets within 45 days.
+      - name: Build Dual Outbound & Inbound Lead Engine
+        definition: Generate leads both by reaching out (calls, emails) and by attracting them (website, content, ads), so
+          leads keep coming all year.
+        example: A software company combined LinkedIn outreach with Google ads for "commercial fleet tracking." It booked
+          more demos and the cost per qualified lead went down.
+      - name: Implement Early Qualification & ROI Proposal Frameworks
+        definition: Quickly screen out poor-fit prospects, and show good-fit ones the return they will get so deals close
+          without discounting.
+        example: A software firm added a calculator to its pitch showing clients would save $45,000 a year. Reps closed more
+          deals without discounting.
+      - name: Deploy CRM Infrastructure & Pipeline Analytics
+        definition: Use a CRM to track leads, conversion rates and sales rep activity in real time.
+        example: An HVAC company set its CRM so reps couldn't send a proposal until they'd completed a site visit. More of
+          the proposals sent turned into sales.
+      - name: Package Acquisition Economics for Growth Capital & Scaling
+        definition: Show lenders and investors what it costs to win a customer and how much each customer is worth.
+        example: A logistics advisory firm showed its bank a year of data proving each $1 spent on getting customers brought
+          back $4.20. The bank approved a $1M growth credit line.
+  - name: Operational and Talent Capacity
+    sub_competencies:
+    - name: Build Performance Capacity
+      definition: Increasing how much work the business can deliver — without mistakes and without hiring at the same pace
+        — by fixing bottlenecks, connecting systems and standardizing work.
+      why_it_matters: Growing sales without the capacity to deliver leads to late orders, errors, burnout and lost customers.
+      skills:
+      - name: Conduct a Value Stream Audit & Map Operational Bottlenecks
+        definition: Walk through every step of delivering the work and find what slows it down the most.
+        example: A sign maker found that customer approval of designs took 4 days and caused a backlog. A simple online approval
+          tool cut it to 3 hours and doubled weekly production.
+      - name: Eliminate Manual Data Hand-Offs & Integrate Tech Workflows
+        definition: Connect software systems so information flows automatically instead of being retyped or tracked in spreadsheets.
+        example: A distributor was retyping online orders into its warehouse software. Connecting the two systems cut processing
+          from 45 minutes to 30 seconds per order.
+      - name: Codify Digital Standard Operating Procedures (SOP) & Quality Gateways
+        definition: Write step-by-step procedures with quality checks so newer staff can do the work correctly.
+        example: An IT company created step-by-step client setup guides. Setup mistakes dropped 85%, and new technicians were
+          fully productive in 10 days instead of 6 weeks.
+      - name: Implement Demand-Driven Capacity Planning & Flexible Resourcing
+        definition: Plan staffing and inventory based on expected demand, using part-time or contract help and automatic reorders.
+        example: An online store trained support staff to pack orders. During the holiday rush, they helped in the warehouse
+          for a few hours a day, avoiding delays without new full-time hires.
+      - name: Package Performance Capacity Proof for Capital Acquisition
+        definition: Show lenders and investors that operations can handle faster growth.
+        example: A food manufacturer showed its bank that recent upgrades increased output 250% and lowered cost per unit
+          18%. It got a $1.2M equipment credit line.
+    - name: Human Capital Scalability
+      definition: Building a hiring, onboarding and development system that lets the business add people quickly without losing
+        quality or culture.
+      why_it_matters: When hiring is rushed and onboarding is chaotic, new hires take months to contribute and core staff
+        burn out.
+      skills:
+      - name: Codify Role Competency Scorecards & Structured Hiring Rubrics
+        definition: Use a clear scorecard for each role and rate every candidate the same way instead of going by gut feeling.
+        example: A services agency kept losing new salespeople. It replaced casual interviews with a scorecard and a 15-minute
+          practice pitch, and 90-day retention rose from 50% to 92%.
+      - name: Build an Automated 30-60-90 Day Onboarding Engine
+        definition: Have a repeatable onboarding plan that gets new hires productive without taking up senior staff time.
+        example: A logistics company created daily training videos and short quizzes for new warehouse leads. They reached
+          full accuracy in 12 days instead of 6 weeks.
+      - name: Implement an Elastic Workforce (Core-and-Flex Model)
+        definition: Keep a core team of full-time staff and add contractors or part-time specialists as needed.
+        example: A software firm kept a small core team and hired an outside agency for seasonal marketing. When demand jumped,
+          it scaled up without adding full-time salaries.
+      - name: Establish Continuous Performance Feedback & Career Pathways
+        definition: Give regular feedback and clear growth paths to keep top people and develop future leaders.
+        example: An IT firm showed support techs exactly which certifications and results led to a promotion. Staff turnover
+          dropped 65% over 18 months.
+      - name: Package Human Capital Scalability for Investors and Lenders
+        definition: Show investors and lenders that growth relies on a system, not on a few heroes.
+        example: An engineering company showed investors it doubled its staff across 3 offices while keeping 95% of employees.
+          It raised $3M at a strong valuation.
+    - name: Develop Growth Leadership
+      definition: Turning managers into leaders who make decisions and hit targets on their own, so the owner is no longer
+        the bottleneck.
+      why_it_matters: If every decision goes through the owner, the business can only grow as far as the owner's time allows.
+      skills:
+      - name: Establish the RACI Governance Matrix & Delegation Boundaries
+        definition: Spell out who is Responsible, Accountable, Consulted and Informed (RACI) for key decisions, and what managers
+          can decide on their own.
+        example: A field services CEO had to approve every repair over $250. Letting regional managers approve up to $2,500
+          cut repair delays from 3 days to 2 hours and freed 15 CEO hours a week.
+      - name: Implement Departmental Scorecards & Weekly Review Rhythms
+        definition: Give each manager numbers to own and a weekly review to track them.
+        example: A software company replaced casual manager check-ins with a focused 45-minute weekly scorecard. The customer
+          team spotted unhappy customers 3 weeks sooner and kept 14% more of them.
+      - name: Upskill Middle Managers with Growth Leadership Training
+        definition: Train managers (often promoted for technical skill) in coaching, delegating and managing performance.
+        example: A manufacturer promoted its best engineer to run operations, but projects slowed. After 60 days of leadership
+          coaching, the team's output rose 40%.
+      - name: Align Executive Compensation & Performance Incentives
+        definition: Tie managers' pay and bonuses to measurable results for their team.
+        example: A logistics company tied its warehouse manager's bonus to on-time shipping and labor costs. The manager improved
+          schedules on their own and saved $85,000 in overtime.
+      - name: Package Leadership Autonomy for Investors and Lenders
+        definition: Show financial partners that the business runs on a team, not just the owner.
+        example: A healthcare tech company showed buyers it had run on its own for 9 months while the founder focused on strategy.
+          It sold for a much higher price.
+  - name: Financial Risk & Resilience
+    sub_competencies:
+    - name: Build and Maintain Working Capital
+      definition: Managing the cash tied up in daily operations — collecting from customers faster, paying suppliers on better
+        terms and keeping a cash reserve.
+      why_it_matters: Fast-growing businesses can be profitable on paper and still run out of cash, because they pay for inventory
+        and payroll before customers pay them.
+      skills:
+      - name: Audit and Compress the Cash Conversion Cycle (CCC)
+        definition: Measure how many days it takes for money spent on inventory or labor to come back as cash, and shorten
+          it.
+        example: A distributor took 65 days to turn spending back into cash. By changing customer terms and getting 60-day
+          terms from suppliers, it cut that to 20 days and freed up $280,000.
+      - name: Automate Accounts Receivable & Restructure Customer Payment Terms
+        definition: Send invoices promptly and automatically, and encourage customers to pay faster (for example, deposits
+          or early-payment discounts).
+        example: An IT company required new monthly clients to pay by automatic bank draft. Unpaid invoices dropped 70% and
+          customers paid in 18 days instead of 48.
+      - name: Negotiate Extended Supplier Terms & Leverage Early-Payment Discounts
+        definition: Use the business's buying volume to get longer payment terms or discounts from suppliers (for example,
+          "2/10 Net 30" — 2% off if paid in 10 days).
+        example: A manufacturer used its steady order volume to get 60-day payment terms from its main supplier, so it paid
+          suppliers around the same time customers paid it.
+      - name: Establish a Rolling 12-Month Cash Flow Forecast & Reserve Fund
+        definition: Forecast cash for the next 12 months, update it monthly, and keep a cash cushion.
+        example: A marketing agency's cash forecast showed a $50,000 seasonal shortfall two months ahead. It delayed an equipment
+          purchase and offered clients an early-pay discount, avoiding a payroll crunch.
+      - name: Package Working Capital Health for Institutional Lenders
+        definition: Show lenders that the business manages its cash with discipline.
+        example: A logistics company showed its bank three years of customers paying within 25 days and healthy cash reserves.
+          It got a $500,000 credit line at a good rate.
+    - name: Build Credit Capacity
+      definition: Building strong business credit and lining up loans and credit lines before they are needed.
+      why_it_matters: Without credit, growing businesses turn to expensive short-term money or give up ownership to investors.
+      skills:
+      - name: Establish Formal Corporate Credit Profiles & Clean Up Financial Statements
+        definition: Separate personal and business credit, and keep clean, accurate financial statements.
+        example: A landscaping company kept getting turned down by banks because its books were informal spreadsheets. With
+          a part-time CFO and proper financial statements, it built strong business credit within 6 months.
+      - name: Optimize Key Financial Ratios for Commercial Underwriting
+        definition: Keep the numbers banks look at (like debt-to-equity and DSCR) within healthy ranges.
+        example: A parts manufacturer cut unneeded overhead and paid down credit card balances, improving its loan-repayment
+          ratio from 1.05 to 1.45. That qualified it for a $750,000 bank loan.
+      - name: Build a Tiered Capital Structure (Tier 1 to Tier 3 Credit)
+        definition: 'Build credit step by step: supplier accounts, then business credit cards, then bank credit lines and
+          loans.'
+        example: An online distributor started with supplier credit, then got equipment financing for a packaging machine,
+          then used that track record to get a $1.5M SBA loan.
+      - name: Proactively Negotiate "Pre-Approved" Credit Lines Before You Need Capital
+        definition: Get credit lines approved while the business is strong — not during a cash emergency.
+        example: A marketing firm got a $250,000 credit line during a strong quarter. Months later, when a big client paid
+          45 days late, it used the line to cover payroll instead of an expensive emergency loan.
+      - name: Package Credit Capacity for Scalable Contract Bidding & Supplier Leverage
+        definition: Use available credit as proof of financial strength to win bigger contracts and better supplier pricing.
+        example: A contractor included a $1M bank credit letter with a city bid. Proving it had the financial strength won
+          it a $3.5M contract over smaller competitors.
+    - name: Enterprise Risk Mitigation
+      definition: Protecting the growing business from major threats — cyber attacks, compliance failures, supplier breakdowns
+        or losing a key person.
+      why_it_matters: One serious event can stop operations. Large customers, lenders and buyers also expect proof the business
+        manages risk.
+      skills:
+      - name: Conduct an Enterprise Risk Audit & Threat Matrix
+        definition: Review risks across operations, finances, technology and regulations, and rank each by how likely and
+          how serious it is.
+        example: A software company found its whole app ran on one server managed by one engineer. It added automatic backups
+          and trained a second person to remove that weak point.
+      - name: Implement Cyber Defense & Regulatory Compliance Protocols
+        definition: Protect data and systems from hackers and meet privacy and industry rules.
+        example: A logistics firm lost a $1.2M contract because it lacked a security certification (SOC 2). After 90 days
+          of work to earn it, it won two large corporate accounts.
+      - name: Establish Operational & Supply Chain Redundancy
+        definition: Have backups for key suppliers, systems and equipment so one failure doesn't stop the business.
+        example: A manufacturer bought a key part from suppliers in both Texas and Mexico. When storms shut the Texas plant,
+          it switched orders to Mexico within a day.
+      - name: Codify Emergency Response & Crisis Communications SOPs
+        definition: Have written plans for what to do and say during a cyber attack, disaster or public-relations problem.
+        example: A financial services firm was hit by a phishing attack. Because it had a written response plan and cyber
+          insurance, systems were isolated in 30 minutes and costs were covered.
+      - name: Package Risk Resilience for Institutional Lenders & Acquirers
+        definition: Show lenders, investors and buyers that the business is a low-risk investment.
+        example: An online brand showed a buyer a full risk review of the business. It lowered its insurance costs 15% and
+          sold for a higher price.
+  - name: Strategic Scaling & Valuation Optimization
+    sub_competencies:
+    - name: Develop Market Expansion
+      definition: Growing into new locations, customer groups or product lines in a planned, repeatable way.
+      why_it_matters: Depending on one market or one type of customer limits growth and leaves the business exposed if that
+        market slows down.
+      skills:
+      - name: Conduct Data-Driven Market Screening & Select Expansion Vectors
+        definition: Compare possible new markets, customer groups or products with a simple scoring system before choosing.
+        example: An HVAC company compared expanding into home services versus commercial work in a nearby city. A scoring
+          sheet showed the nearby city was the better fit, since its existing processes carried over.
+      - name: Codify the "Market Entry Playbook"
+        definition: Write down the steps to open a new market so the process can be repeated.
+        example: An IT company wrote a "branch in a box" guide for opening new offices. Its second location was profitable
+          in 60 days instead of 9 months.
+      - name: Launch Multi-Channel Local Acquisition & Channel Partnerships
+        definition: Win customers in the new market through direct sales plus local partners.
+        example: A security company entering a new city partnered with three property management firms. It built $180,000
+          in new sales opportunities within 45 days.
+      - name: Establish Regional Operations & Local Leadership Governance
+        definition: Put local managers and systems in place so new locations run well without senior leaders stepping in every
+          day.
+        example: An accounting firm hired a dedicated leader for its new healthcare line, with a weekly 30-minute review.
+          It brought in $350,000 a year within 6 months with little CEO time.
+      - name: Package Market Expansion Proof for Capital Acquisition
+        definition: Show lenders, investors and buyers that the business knows how to expand successfully.
+        example: A logistics company showed its bank it had opened three profitable locations in three years using the same
+          playbook. It got a $2.5M credit line.
+    - name: Grow & Maintain Equity
+      definition: Increasing what the business is worth while the owner keeps control — through recurring revenue, loyal customers,
+        protected assets, and borrowing instead of selling ownership.
+      why_it_matters: Giving up ownership too early can leave the owner with a small share of a business they no longer control.
+      skills:
+      - name: Transition Transactional Sales into High-Margin Recurring Revenue
+        definition: Move from one-time sales to subscriptions, retainers or contracts.
+        example: A security installer moved from one-time installs to 3-year monitoring contracts. Recurring revenue grew
+          from 10% to 65% of sales, and the business became worth much more.
+      - name: Maximize Net Revenue Retention (NRR) & Customer LTV
+        definition: Grow revenue from existing customers (Net Revenue Retention) so the business grows even without adding
+          new customers.
+        example: A software and advisory firm sold compliance audits to existing clients. Revenue from current clients grew
+          22% in a year without spending more on ads.
+      - name: Utilize Non-Dilutive Capital Facilities for Expansion
+        definition: Use loans and credit lines — instead of selling ownership — to fund growth.
+        example: A manufacturer needed $1M for a second production line. Instead of selling 25% of the company, it used an
+          SBA equipment loan and a bank credit line — keeping 100% ownership.
+      - name: Codify Intellectual Property & High-Switching-Cost Moats
+        definition: Protect what makes the business unique (brand, methods, technology) and make it hard for customers to
+          switch away.
+        example: A consulting firm trademarked its audit method and gave clients reports through its own online portal. Because
+          their history lived there, 96% of clients stayed.
+      - name: Package Enterprise Value Metrics for Debt & Equity Recapitalization
+        definition: Organize clean financials and key numbers that show what the business is worth.
+        example: An environmental company showed a buyer three years of verified recurring revenue and a leadership team that
+          ran without the founder. It sold for 30% more than similar companies.
+    - name: Exit & Capital Readiness
+      definition: Running the business as if a buyer or lender could review it tomorrow — clean financials, organized records
+        and a business that runs without the owner.
+      why_it_matters: 'Being ready leads to higher valuations, faster deals and more options: selling, raising money or refinancing.'
+      skills:
+      - name: Conduct a Sell-Side Quality of Earnings (QofE) & Financial Clean-Up
+        definition: Have the financials reviewed and adjusted the way a buyer would (Quality of Earnings), and move to standard
+          accrual accounting (GAAP).
+        example: A distributor's profit looked like $1.2M. A buyer-style review found $350,000 in one-time and personal expenses,
+          showing true profit was $1.55M — which raised the sale price by $2.1M.
+      - name: Establish a Continuous Virtual Data Room (VDR)
+        definition: Keep all corporate, legal, tax and operations records in a secure online folder that is always up to date.
+        example: A software company kept an up-to-date online document folder. When a buyer made an offer, it gave access
+          in 12 hours and the deal closed smoothly in 30 days.
+      - name: Eliminate Key-Person Dependencies & Prove Management Autonomy
+        definition: Show that the business keeps making money without the owner's daily involvement.
+        example: An environmental services founder handed client management to two vice presidents. The buyer paid 95% in
+          cash at closing instead of tying payment to the founder staying for two years.
+      - name: Maximize Recurring Revenue & Intellectual Property Moats
+        definition: Increase contract-based, repeat revenue and protect the brand and other unique assets.
+        example: A security company turned half of its one-time clients into yearly monitoring contracts. Recurring revenue
+          reached 60% of sales and the company's value more than doubled.
+      - name: Run a Competitive Capital or Exit Process
+        definition: Bring in several lenders, investors or buyers at the same time to get the best terms.
+        example: A manufacturer invited three private equity firms to bid at the same time. The competition raised the final
+          price 25% above the first offer.
+    - name: Institutional Governance
+      definition: Running the business with formal oversight — real-time dashboards, an advisory board and a regular leadership
+        meeting rhythm.
+      why_it_matters: Managing by gut feeling or old monthly reports lets problems slip by until it's too late.
+      skills:
+      - name: Design the Executive BI Dashboard & Leading Indicator Engine
+        definition: Move from spreadsheets to automatic dashboards that track early-warning numbers daily or weekly.
+        example: A logistics company only reviewed fuel costs in monthly reports. A daily dashboard of miles per gallon and
+          idle time caught waste right away and saved $120,000 a year.
+      - name: Form a Strategic Advisory Board or Board of Directors
+        definition: Bring in outside experts to advise leadership and hold them accountable.
+        example: A healthcare firm added a former hospital executive and a banker to its advisory board. They opened doors
+          to three hospital contracts and helped get a $2M credit line.
+      - name: Implement the Structured Governance Meeting Rhythm
+        definition: Replace unfocused status meetings with a regular, structured leadership review.
+        example: A software company replaced daily unplanned manager chats with a weekly structured review. Projects finished
+          35% faster because problems were solved within a week.
+      - name: Construct an Audit-Ready Virtual Data Room (VDR)
+        definition: Keep governance, legal, tax and financial records organized in a secure online folder.
+        example: An engineering firm kept its records in an up-to-date online folder. When a buyer appeared, it gave access
+          within 24 hours and closed the sale in 45 days.
+      - name: Package Governance Strength for Lenders, Investors, and Partners
+        definition: Use good governance to build trust with bankers, investors and large clients.
+        example: A contractor included its advisory board and live project scorecards in a city bid. Showing strong oversight
+          helped it win a $5M project.
+- id: tier3
+  name: Preparing to Scale
+  tier: 3
+  description: Businesses under pressure to scale. They shift from relying on internal resources and tight owner control to
+    a wider network of contracts, partners and systems.
+  categories:
+  - name: Viability
+    sub_competencies:
+    - name: Scaling Customer Acquisition
+      definition: Building a repeatable sales and marketing system that can multiply the number of customers — not dependent
+        on the founder, using several channels and spending wisely.
+      why_it_matters: Founder relationships and referrals don't scale. A repeatable system makes growth predictable.
+      skills:
+      - name: Define the Ideal Customer Profile & Refine Messaging
+        definition: Sharpen the description of the best customers and update the messaging to speak directly to them.
+        example: A landscaping company reviewed its best accounts and found property management firms were its most profitable
+          customers. It rewrote its website and emails to speak directly to property managers.
+      - name: Codify the Non-Founder Sales Playbook
+        definition: Document the sales process so a sales team can close deals without the owner.
+        example: A staffing agency's founder closed every deal. She recorded her sales calls, turned them into a script and
+          training, and two new salespeople were closing deals on their own within 60 days.
+      - name: Build & Test Multi-Channel Lead Engines
+        definition: Develop 2–3 reliable lead sources (paid ads, outreach, partners) and test which ones work best.
+        example: A B2B services firm tested Google ads, LinkedIn outreach and a referral partnership for three months each.
+          Referrals brought the cheapest customers, so it put more budget there.
+      - name: Optimize Conversion Metrics & CRM Automation
+        definition: Track how many prospects move through each sales stage, and use CRM automation for follow-ups.
+        example: A software company tracked each sales stage in its CRM and found many leads stalled after the demo. An automatic
+          follow-up email after every demo raised closed sales by 20%.
+      - name: Package Acquisition Scalability for Lenders & Investors
+        definition: Show lenders and investors that every marketing dollar brings back profitable customers.
+        example: A marketing services company showed its bank that each $1 spent on marketing brought back $4 in profit within
+          a year. The bank approved a growth credit line.
+    - name: Maximizing Financial Performance
+      definition: Using financial controls to grow profit and cash as the business scales — fixing profit leaks, speeding
+        up cash flow and forecasting ahead.
+      why_it_matters: Rising sales can hide shrinking margins and cash problems that push even a growing business into trouble.
+      skills:
+      - name: Audit Unit Economics & Plug Profit Leaks
+        definition: Look at profit by product, customer and service to find what is losing money.
+        example: A maintenance firm grew sales 35% a year but profit stayed flat. It found custom client requests were eating
+          margins, so it standardized services and re-priced low-profit contracts.
+      - name: Optimize the Working Capital Cycle (AR/AP Management)
+        definition: Collect from customers faster (accounts receivable) and manage when you pay suppliers (accounts payable)
+          to free up cash.
+        example: A distributor sent automatic invoice reminders and required cards for small orders. Customers paid in 28
+          days instead of 58, freeing $280,000 without borrowing.
+      - name: Implement Rolling 12-Month Cash Flow Forecasting
+        definition: Look 12 months ahead with a cash forecast updated monthly, instead of only reviewing past results.
+        example: A services business's 12-month cash forecast showed a $150,000 shortfall four months ahead. It got a credit
+          line at 6% interest instead of emergency credit at 18%.
+      - name: Build Real-Time Executive Financial Scorecards
+        definition: Give department heads the financial numbers that their work affects.
+        example: A contractor gave project managers a weekly profit report for each job. They adjusted staffing as they went,
+          and average job profit rose from 22% to 31%.
+      - name: Package Financial Performance for Capital Acquisition & Valuation
+        definition: Present the business's financial strength to get credit, attract investors and increase its value.
+        example: A logistics company showed its bank three years of strong profit growth in audited statements. It got a $1.5M
+          credit line at a good rate.
+  - name: Capacity
+    sub_competencies:
+    - name: Operational Excellence
+      definition: Making operations consistent and efficient so the business can handle much more volume without adding the
+        same amount of staff.
+      why_it_matters: Growing sales without strong operations means more errors, late deliveries, lost customers and shrinking
+        margins.
+      skills:
+      - name: Map the Core Value Stream & Eliminate Operational Friction
+        definition: Review workflows from start to finish to remove bottlenecks, extra hand-offs and manual data entry.
+        example: A logistics company took 48 hours to process new orders because data was entered twice. Mapping the process
+          and connecting the systems cut it to 15 minutes.
+      - name: Codify Tribal Knowledge into Standard Operating Procedures (SOPs)
+        definition: Write down the know-how that lives in key employees' heads as procedures anyone can follow.
+        example: A professional services firm needed 90 days to train a new account manager. A library of written procedures,
+          videos and checklists cut that to 21 days.
+      - name: Automate Systems & Integrate Digital Infrastructure
+        definition: Replace scattered tools and workarounds with connected software.
+        example: A distributor replaced separate spreadsheets for sales, inventory and billing with one connected system.
+          Orders flowed automatically and staff stopped double-checking data by hand.
+      - name: Implement Delegated Governance & Management Framework
+        definition: Move decisions from the owner to managers, with clear limits on what each can approve.
+        example: An engineering firm's founder approved every purchase over $250. Letting department leads approve up to $5,000
+          sped up projects 30% and gave the founder 12 hours a week back.
+      - name: Package Operational Excellence into Market-Facing Advantage
+        definition: Use reliable operations as a selling point with customers, lenders and investors.
+        example: A facility maintenance company won contracts over cheaper competitors by showing clients live reporting and
+          a guaranteed 2-hour emergency response.
+    - name: Scalable Infrastructure
+      definition: Upgrading technology, systems and physical operations so they can handle much bigger volume without breaking.
+      why_it_matters: Spreadsheets and disconnected tools that worked when the business was small cause breakdowns at higher
+        volume.
+      skills:
+      - name: Audit Current Infrastructure & Identify Capacity Ceilings
+        definition: Find which systems, data or facilities would break if volume tripled.
+        example: An online store found its inventory system crashed above 500 orders an hour. Testing before the holiday rush
+          uncovered the problem in time to fix it.
+      - name: Unify Core Digital Architecture via API Integrations
+        definition: Connect the business's software so data flows automatically between programs (that's what an API does).
+        example: A distributor connected its CRM to its warehouse system. When a sale closes, shipping and invoicing happen
+          automatically, cutting order-to-ship time from 24 hours to 15 minutes.
+      - name: Transition to Cloud-Native and Modular Systems
+        definition: Move to cloud-based systems that can grow or shrink with demand.
+        example: A payments startup moved to cloud systems that grow with demand. When a news story sent 8 times the normal
+          traffic overnight, the site never went down.
+      - name: Standardize Physical & Partner Infrastructure (Supply Chain Elasticity)
+        definition: Set standards and backups across facilities, the supply chain and outside vendors.
+        example: A food manufacturer created a standard layout and vendor list for new facilities. Its second and third plants
+          opened in 90 days instead of 9 months, at 25% lower cost.
+      - name: Package Infrastructure Excellence as a Competitive Sales Weapon
+        definition: Show customers and partners the business's reliability, security and speed.
+        example: A healthcare software company won hospital contracts over larger competitors by showing its security certification,
+          backup systems and fast performance.
+    - name: Right-Sizing Workforce
+      definition: Making sure the business has the right number of people, with the right skills, in the right roles for its
+        next stage of growth.
+      why_it_matters: Unplanned growth leads either to too many layers of management or to overloaded key staff who burn out.
+      skills:
+      - name: Conduct a Workforce Time Audit & Capacity Analysis
+        definition: Look at how staff time is spent to find wasted effort, overlap or shortages.
+        example: A services firm found senior consultants spent 35% of their time formatting reports and scheduling. Hiring
+          an administrative coordinator freed them to bill 25% more hours.
+      - name: Redesign the Target Operating Model (TOM) Around Core Capabilities
+        definition: Design the organization around what the bigger business will need, not around current job titles.
+        example: 'An online store reorganized its 12-person customer service team into two specialized groups: tech support
+          and returns. Problems were solved 40% faster.'
+      - name: Implement a Fractional & Hybrid Workforce Strategy
+        definition: Combine core employees with part-time, contract or fractional specialists so the team can flex with demand.
+        example: Instead of hiring a $250,000-a-year marketing executive, a software company hired a part-time (fractional)
+          one for $6,000 a month — saving $178,000 while tripling sales opportunities.
+      - name: Establish Key Performance Indicators (KPIs) & Upskilling Programs
+        definition: Give staff the training, tools and clear targets they need for higher volume.
+        example: A manufacturer cross-trained workers with video instructions. When demand jumped for one product, workers
+          moved over without temps or overtime.
+      - name: Communicate & Execute Strategic Realignment
+        definition: Make changes openly to keep morale up and hold on to key people.
+        example: When automation replaced some admin tasks, a logistics company offered retraining. 70% of those employees
+          moved into client service roles, keeping morale and culture strong.
+  - name: Risk Mitigation & Governance
+    sub_competencies:
+    - name: Mitigating Risk
+      definition: Finding and reducing the risks that grow as a business scales — legal, financial, cyber, key people, and
+        depending on a few customers or suppliers.
+      why_it_matters: Unmanaged risks can wipe out years of profit overnight; well-managed risk lowers borrowing costs and
+        wins larger clients.
+      skills:
+      - name: Conduct a Comprehensive Risk & Vulnerability Audit
+        definition: Review every department to find weak points and single points of failure.
+        example: A medical billing firm found 60% of revenue came from one client and only one developer had access to its
+          code. It started marketing to new clients and gave a second developer access.
+      - name: Implement Standardized Governance Controls
+        definition: Set clear rules, safety procedures and compliance schedules.
+        example: A construction company used a standard safety checklist on every job. Two years with no incidents cut its
+          workers' comp insurance 35%, adding $85,000 to profit.
+      - name: Secure Digital Infrastructure & Data Redundancy
+        definition: Protect data and systems from hackers and equipment failure, with backups.
+        example: A software startup completed a security certification (SOC 2). That let it pass a large company's security
+          review and win a $500,000 account.
+      - name: Mitigate Financial & Customer Concentration Exposure
+        definition: Avoid relying on a few customers for most of the revenue, and protect against late payments and cost swings.
+        example: A manufacturer required 50% deposits and 40% at shipment on custom orders. When a big buyer went bankrupt,
+          it lost only 10% of the order instead of all of it.
+      - name: Package Risk Mitigation into a Commercial & Investment Weapon
+        definition: Use strong risk management to win large clients, get lower interest rates and increase the business's
+          value.
+        example: An IT company showed a buyer that every client contract had clear service standards, the founder wasn't needed
+          day to day, and security was strong. It sold for a much higher price.
+    - name: Fortifying Supply Chain
+      definition: Making sure supplies and deliveries keep flowing as the business grows — backup suppliers, smarter inventory
+        and supplier performance standards.
+      why_it_matters: Fragile supply chains cause stock-outs, delays and higher costs that hurt customers and margins.
+      skills:
+      - name: Conduct a Vulnerability & Single-Point-of-Failure Audit
+        definition: Find the places where one supplier, shipping route or part could stop the business.
+        example: An electronics maker found one key part came from a single overseas supplier with a 12-week wait. It lined
+          up two U.S. backups and avoided a shutdown when shipping stalled.
+      - name: Establish a Multi-Sourced Vendor Network (Multiple-Sourcing Strategy)
+        definition: Use more than one supplier for key items, ideally in different locations.
+        example: A clothing brand made 80% overseas and 20% in Mexico. When demand tripled after a viral post, the Mexico
+          plant ramped up in 5 days and captured $1.2M in sales.
+      - name: Implement Dynamic Inventory & Lead-Time Optimization
+        definition: Use data and automatic reordering instead of guessing how much inventory to buy.
+        example: A distributor connected its system to supplier stock levels so reorders happen automatically based on recent
+          sales. It held 22% less inventory and filled 99% of orders.
+      - name: Institute Vendor Scorecards & Quality Control Service-Level-Agreements
+        definition: Rate suppliers on quality, on-time delivery and service against clear, agreed standards.
+        example: A food company required suppliers to deliver on time and complete 98% of the time. Suppliers who fell short
+          lost part of their orders, and overall delivery improved 15%.
+      - name: Package Supply Chain Fortification as a Market Advantage
+        definition: Use a reliable supply chain as a selling point and to get better credit terms.
+        example: An HVAC equipment supplier won a large government contract over cheaper bidders by proving it had backup
+          suppliers and 90 days of stock for every key part.
+    - name: Developing High-Performance Leadership
+      definition: Building a leadership team that runs the business day to day and carries out the strategy, so the company
+        no longer depends on the founder.
+      why_it_matters: If every decision lands on the owner's desk, the owner becomes the limit on growth — and buyers and
+        lenders see that as a risk.
+      skills:
+      - name: Audit Leadership Capacity & Define the Target Operating Model
+        definition: Map the current management structure and find where everything depends on one person.
+        example: A services firm's founder had 11 people reporting directly to her. Reorganizing into three units with promoted
+          leaders cut her direct reports to 3 and freed her to focus on strategy.
+      - name: Implement RACI Governance & Delegated Decision Authority
+        definition: Define what managers can approve on their own and what needs executive approval (RACI — Responsible, Accountable,
+          Consulted, Informed).
+        example: A manufacturer's founder spent 12 hours a week approving purchases over $500. Letting plant managers approve
+          up to $5,000 sped up projects by 40%.
+      - name: Establish a Management Scorecard Cadence ("Winning the Week")
+        definition: Train leaders to manage with data and a weekly review meeting.
+        example: A software company held a weekly 45-minute leadership scorecard meeting. Department leads caught project
+          delays 3 weeks earlier than with monthly reviews.
+      - name: Institute Leadership Training & Management Upskilling
+        definition: Coach managers to move from doing the work to leading people and strategy.
+        example: A logistics company put five supervisors through a 12-week leadership program. Within 6 months their teams
+          produced 25% more without hiring outside managers.
+      - name: Package Leadership Strength as an Enterprise Valuation Driver
+        definition: Show investors and lenders the strength of the management team.
+        example: A healthcare tech company sold for a much higher price than similar companies because its managers had run
+          the business independently for over a year.
+  - name: Market Dominance
+    sub_competencies:
+    - name: Customer Lifetime Value
+      definition: Earning more from each customer over time — fast onboarding, spotting at-risk customers early, upgrades
+        and referrals.
+      why_it_matters: Constantly replacing lost customers is expensive. Keeping and growing existing customers is the cheapest
+        way to grow.
+      skills:
+      - name: Optimize Onboarding & Accelerate Time-to-Value (TTV)
+        definition: Help new customers get their first real result as quickly as possible.
+        example: A marketing agency delivered a competitor analysis within 72 hours of signing new clients. Clients saw value
+          right away, and early cancellations dropped from 22% to 4%.
+      - name: Build Proactive Customer Health Scoring System
+        definition: Track warning signs (less usage, complaints, late payments) that a customer may leave, so you can act
+          early.
+        example: A software company set its CRM to alert account managers when a client's usage dropped 20% in two weeks.
+          Reaching out early saved $320,000 a year in revenue.
+      - name: Codify Account Expansion & Cross-Sell Pathways
+        definition: Create upgrade and add-on options for existing customers and know when to offer them.
+        example: An IT company offered a cybersecurity add-on during quarterly client reviews. 45% of clients upgraded, adding
+          $1,200 a month per account.
+      - name: Implement Customer Advocacy & Referral Engines
+        definition: Turn happy customers into referral sources, reviewers and case studies.
+        example: A consulting firm invited its longest-standing clients to an advisory group with exclusive industry data.
+          Members made 18 high-quality introductions in 6 months.
+      - name: Package LTV Expansion for Lenders & Investors
+        definition: Show lenders and investors that growth comes from loyal customers who keep buying more.
+        example: An equipment leasing firm showed its bank that existing customers spent 22% more each year for three years.
+          It got a $2M credit line at a good rate.
+    - name: Creating Market Power
+      definition: Becoming the go-to leader in a specific niche, so customers choose the business for its value rather than
+        its price, and competitors find it hard to catch up.
+      why_it_matters: In a crowded market, growth means endless discounting. Market power lets the business set its prices
+        and terms.
+      skills:
+      - name: Define and Own a Niche Sub-Category (Category Leadership)
+        definition: Focus on a specific industry, area or need and become the best-known name for it.
+        example: A general IT support company focused only on surgery centers that must follow patient privacy rules. It doubled
+          its monthly rates and won 70% of local surgery centers.
+      - name: Build High Switching Costs & Operational Integration
+        definition: Become so built into customers' daily operations that switching to a competitor would be a hassle.
+        example: A facility management firm gave clients a dashboard storing 5 years of safety inspection records. Switching
+          providers would mean losing that history, so clients stayed.
+      - name: Secure Intellectual Property & Exclusive Channel Distribution
+        definition: Protect unique products or methods with trademarks, patents or exclusive distribution deals.
+        example: A building supplier got exclusive regional rights to sell a patented insulation product. Competitors had
+          to buy through them or use weaker alternatives.
+      - name: Leverage Dominance to Command Supplier & Channel Terms
+        definition: Use market share to get better prices, payment terms and priority from suppliers.
+        example: A medical equipment distributor used its 40% share of the Texas market to get 90-day payment terms and a
+          12% rebate from manufacturers.
+      - name: Package Market Power as a Moat for Lenders & Investors
+        definition: Show lenders and investors how the business's market position protects future revenue.
+        example: A niche software company kept 98.5% of its clients each year because its software was built into their systems.
+          Buyers valued it much higher because of that.
+glossary:
+- term: 3-Statement Model
+  meaning: Linked projections of the profit & loss statement, balance sheet and cash flow statement.
+- term: API
+  meaning: Application Programming Interface — the way two software programs connect and share data automatically.
+- term: AR / AP
+  meaning: Accounts Receivable (money customers owe you) / Accounts Payable (money you owe suppliers).
+- term: Bankability
+  meaning: How ready a business is to qualify for a bank loan.
+- term: BI Dashboard
+  meaning: Business Intelligence dashboard — a screen that shows key business numbers automatically.
+- term: Break-even
+  meaning: The point where sales cover all costs — no profit and no loss.
+- term: CAC
+  meaning: Customer Acquisition Cost — how much it costs, on average, to win one new customer.
+- term: Cap Table
+  meaning: Capitalization table — a list of who owns what percentage of the company.
+- term: Capital Injection
+  meaning: The owner's own cash put into the business, often required by lenders (like a down payment).
+- term: Capital Stack
+  meaning: 'The mix of money used to fund a business: owner money, loans, investors and supplier credit.'
+- term: CCC
+  meaning: Cash Conversion Cycle — the number of days between paying for inventory or labor and getting paid by customers.
+- term: Churn
+  meaning: Customers who stop buying or cancel.
+- term: COGS
+  meaning: Cost of Goods Sold — the direct cost to make or deliver what you sell.
+- term: Collateral
+  meaning: Assets pledged to secure a loan, which the lender can take if the loan isn't repaid.
+- term: Contribution Margin
+  meaning: What's left from each sale after direct costs, available to pay fixed bills and generate profit.
+- term: CRM
+  meaning: Customer Relationship Management — software to track customers, leads and sales activity (e.g., HubSpot, Salesforce).
+- term: D-U-N-S Number
+  meaning: A free business ID from Dun & Bradstreet, used to build a business credit file.
+- term: DSCR
+  meaning: Debt Service Coverage Ratio — cash available to pay debt ÷ debt payments. Lenders usually want 1.25 or higher.
+- term: Due Diligence
+  meaning: The detailed review a lender, investor or buyer does before committing money.
+- term: EBITDA
+  meaning: Earnings Before Interest, Taxes, Depreciation and Amortization — a common measure of operating profit.
+- term: EIN
+  meaning: Employer Identification Number — the business's federal tax ID.
+- term: Equity
+  meaning: Ownership in the business.
+- term: Fractional
+  meaning: A part-time or shared specialist (for example, a fractional CFO) instead of a full-time hire.
+- term: GAAP
+  meaning: Generally Accepted Accounting Principles — the standard accounting rules lenders and buyers expect.
+- term: GTM
+  meaning: Go-To-Market — the plan for reaching and selling to customers.
+- term: ICP
+  meaning: Ideal Customer Profile — a detailed description of the best-fit customer.
+- term: IP
+  meaning: Intellectual Property — things the business creates and owns, like brand names, logos, methods, software or patents.
+- term: KPI
+  meaning: Key Performance Indicator — a key number used to track how the business is doing.
+- term: LOI
+  meaning: Letter of Intent — a written statement that a customer or partner plans to do business with you.
+- term: LTV
+  meaning: Customer Lifetime Value — the total profit a customer brings over the whole relationship.
+- term: LTV:CAC
+  meaning: How much a customer is worth compared to what it cost to win them. 3:1 or better is considered healthy.
+- term: Moat
+  meaning: Something that protects the business from competitors, like a strong brand or high switching costs.
+- term: Net-30
+  meaning: Payment terms that let a buyer pay the invoice within 30 days.
+- term: Non-Dilutive
+  meaning: Funding that doesn't require giving up ownership (for example, loans or grants).
+- term: NRR
+  meaning: Net Revenue Retention — how much revenue you keep and grow from existing customers over a year. Over 100% means
+    existing customers are spending more.
+- term: OKR
+  meaning: 'Objectives and Key Results — a goal-setting method: what you want to achieve and how you will measure it.'
+- term: OpEx
+  meaning: Operating Expenses — the ongoing costs of running the business.
+- term: PAYDEX
+  meaning: Dun & Bradstreet's business payment score (1–100). 80 or higher means bills are paid on time.
+- term: PMF
+  meaning: Product-Market Fit — when a product clearly meets the needs of a market that wants it.
+- term: Pro-Forma
+  meaning: Projected (future) financial statements.
+- term: QA
+  meaning: Quality Assurance — checks that catch mistakes before customers see them.
+- term: QofE
+  meaning: Quality of Earnings — an independent review of a company's real, repeatable profit, usually before a sale.
+- term: RACI
+  meaning: Responsible, Accountable, Consulted, Informed — a chart that shows who does what on each decision or task.
+- term: Recapitalization
+  meaning: Changing how a company is funded — for example, replacing some ownership with debt.
+- term: Recurring Revenue
+  meaning: Revenue that repeats automatically, like subscriptions, retainers or contracts.
+- term: SBA 7(a)
+  meaning: The U.S. Small Business Administration's most common loan program, partly guaranteed by the government.
+- term: SBA Preferred Lender (PLP)
+  meaning: A lender the SBA allows to approve SBA loans directly, which usually makes the process faster.
+- term: SLA
+  meaning: Service-Level Agreement — an agreed standard for speed or quality of service.
+- term: Soft Launch
+  meaning: A quiet, limited opening to test everything before the full public launch.
+- term: SOP
+  meaning: Standard Operating Procedure — written step-by-step instructions for doing a task.
+- term: Switching Costs
+  meaning: The time, money or hassle a customer would face to change to a competitor.
+- term: TOM
+  meaning: Target Operating Model — a plan for how the organization should be structured to reach its goals.
+- term: Trade Credit
+  meaning: When a supplier lets you buy now and pay later.
+- term: Underwriting
+  meaning: A lender's process for reviewing a loan application and deciding whether to approve it.
+- term: Unit Economics
+  meaning: The revenue and costs tied to a single sale or customer — showing whether each sale makes money.
+- term: Valuation Multiple
+  meaning: How buyers and investors price a business — for example, 4 × annual profit.
+- term: Value Stream
+  meaning: All the steps it takes to deliver a product or service to a customer.
+- term: VDR
+  meaning: Virtual Data Room — a secure online folder of business documents for lenders, investors or buyers.
+- term: Working Capital
+  meaning: The cash available for day-to-day operations (current assets minus current liabilities).

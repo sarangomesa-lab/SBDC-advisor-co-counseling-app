@@ -1,0 +1,54 @@
+# Centers shown in the "Which SBDC are you from?" dropdown.
+# Edit names, phones or emails here. `short` is used as a column title on Network coverage. Leave email blank ("") if there is none.
+# Renaming a center does NOT update advisors who already shared under the old name.
+centers:
+- name: Sul Ross State University SBDC
+  short: Sul Ross
+  city: Alpine
+  phone: 432.837.8694
+  email: sbdc-srsu@sulross.edu
+- name: Texas State University SBDC
+  short: Texas State
+  city: Austin
+  phone: 512.420.9379
+  email: sbdc@txstate.edu
+- name: Del Mar College SBDC
+  short: Del Mar
+  city: Corpus Christi
+  phone: 361.698.1021
+  email: ""
+- name: SRSU International SBDC (Rio Grande College)
+  short: SRSU Intl
+  city: Eagle Pass, Del Rio & Uvalde
+  phone: 830.758.5023
+  email: sbdc-rgc@sulross.edu
+- name: UT Rio Grande Valley SBDC
+  short: UTRGV
+  city: Edinburg
+  phone: 956.665.7535
+  email: sbdc@utrgv.edu
+- name: El Paso Community College SBDC
+  short: EPCC
+  city: El Paso
+  phone: 915.831.7743
+  email: avelazc2@epcc.edu
+- name: Texas A&M International University SBDC
+  short: TAMIU
+  city: Laredo
+  phone: 956.326.2827
+  email: sbdc@tamiu.edu
+- name: Angelo State University SBDC
+  short: Angelo State
+  city: San Angelo
+  phone: 325.942.2098
+  email: sbdc@angelo.edu
+- name: UTSA SBDC
+  short: UTSA
+  city: San Antonio
+  phone: 210.458.2460
+  email: sasbdc@utsa.edu
+- name: University of Houston-Victoria SBDC
+  short: UHV
+  city: Victoria
+  phone: 361.485.4485
+  email: sbdc@uhv.edu
